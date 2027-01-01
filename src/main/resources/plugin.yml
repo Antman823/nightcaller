@@ -1,0 +1,8 @@
+name: NightCaller
+version: 0.2.0
+main: nh.Main
+api-version: '1.21'
+commands:
+  horror:
+    description: Night Caller horror game
+    usage: /horror <join|start|leave|menu|stop|rebuild>
